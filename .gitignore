@@ -1,0 +1,15 @@
+node_modules/
+.env
+*.log
+dist/
+build/
+cache/
+artifacts/
+typechain/
+typechain-types/
+*.db
+*.db-journal
+credchain.db*
+uploads/
+coverage/
+.DS_Store

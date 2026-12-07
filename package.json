@@ -1,0 +1,32 @@
+{
+  "name": "credchain",
+  "version": "1.0.0",
+  "description": "CredChain - Decentralized Student Document Issuance & Verification System",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:server": "npm --prefix server run build",
+    "build:client": "npm --prefix client run build",
+    "build": "npm run build:server && npm run build:client",
+    "start": "npm --prefix server run start",
+    "seed": "npm --prefix server run seed",
+    "test:contracts": "npm --prefix contracts test",
+    "compile:contracts": "npm --prefix contracts run compile",
+    "deploy:sepolia": "npm --prefix contracts run deploy:sepolia"
+  },
+  "keywords": [
+    "web3",
+    "academic-credentials",
+    "ethereum",
+    "sepolia",
+    "ipfs",
+    "tamper-proof"
+  ],
+  "dependencies": {
+    "@capacitor/core": "^8.6.2"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/cli": "^8.6.2"
+  }
+}
